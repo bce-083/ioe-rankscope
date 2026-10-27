@@ -1,0 +1,212 @@
+check,severity,record_key,message
+seed_crosscheck,info,2082|Pulchowk Campus|Civil Engineering|regular,"Open-list figures agree with seed table: [318,331,341]"
+seed_crosscheck,info,2082|Pulchowk Campus|Civil Engineering|full_fee,"Open-list figures agree with seed table: [787,981,985,778]"
+seed_crosscheck,info,2082|Pulchowk Campus|Civil Engineering|full_fee,Max rank 997 agrees with seed table
+seed_crosscheck,info,2082|Pulchowk Campus|Architecture|regular,"Open-list figures agree with seed table: [1270,1285]"
+seed_crosscheck,info,2082|Pulchowk Campus|Architecture|full_fee,"Open-list figures agree with seed table: [2214,2413,2498,1429]"
+seed_crosscheck,info,2082|Pulchowk Campus|Electrical Engineering|regular,"Open-list figures agree with seed table: [370,391,393,233]"
+seed_crosscheck,info,2082|Pulchowk Campus|Electrical Engineering|full_fee,"Open-list figures agree with seed table: [1009,1230,1319,841]"
+seed_crosscheck,info,"2082|Pulchowk Campus|Electronics, Communication and Information Engineering|regular","Open-list figures agree with seed table: [84,87]"
+seed_crosscheck,info,"2082|Pulchowk Campus|Electronics, Communication and Information Engineering|full_fee","Open-list figures agree with seed table: [330,356,376]"
+seed_crosscheck,info,2082|Pulchowk Campus|Computer Engineering|regular,Open-list figures agree with seed table: [27]
+seed_crosscheck,warning,2082|Pulchowk Campus|Computer Engineering|full_fee,"Position conflict: compilation lists [179,193,196] but seed table has [179,193,null,196]. Corrected to seed positions (original positions preserved in notes)."
+seed_crosscheck,info,2082|Pulchowk Campus|Mechanical Engineering|regular,"Open-list figures agree with seed table: [334,373,387,324]"
+seed_crosscheck,info,2082|Pulchowk Campus|Mechanical Engineering|full_fee,"Open-list figures agree with seed table: [943,1181,1263,700]"
+seed_crosscheck,info,2082|Pulchowk Campus|Mechanical Engineering|full_fee,Max rank 844 agrees with seed table
+seed_crosscheck,info,2082|Pulchowk Campus|Aerospace Engineering|regular,Open-list figures agree with seed table: [386]
+seed_crosscheck,info,2082|Pulchowk Campus|Aerospace Engineering|full_fee,"Open-list figures agree with seed table: [1670,1868,1933,534]"
+seed_crosscheck,warning,2082|Pulchowk Campus|Chemical Engineering|regular,"Position conflict: compilation lists [841,881,587] but seed table has [841,881,null,587]. Corrected to seed positions (original positions preserved in notes)."
+seed_crosscheck,info,2082|Pulchowk Campus|Chemical Engineering|full_fee,"Open-list figures agree with seed table: [2637,3635,4112,2871]"
+seed_crosscheck,info,2082|Pulchowk Campus|Chemical Engineering|full_fee,Max rank 3806 agrees with seed table
+max_vs_lists,review,2080|Pulchowk Campus|Civil Engineering|full_fee|open,Reported maximum 742 is below the worst listed rank 871; not treated as a reliable maximum.
+max_vs_lists,review,"2080|Pulchowk Campus|Electronics, Communication and Information Engineering|regular|open",Reported maximum 32 is below the worst listed rank 133; not treated as a reliable maximum.
+max_vs_lists,review,2080|Pulchowk Campus|Computer Engineering|full_fee|open,Reported maximum 221 is below the worst listed rank 244; not treated as a reliable maximum.
+max_vs_lists,review,2080|Thapathali Campus|Architecture|regular|open,Reported maximum 1095 is below the worst listed rank 1268; not treated as a reliable maximum.
+max_vs_lists,review,2080|Thapathali Campus|Computer Engineering|full_fee|open,Reported maximum 455 is below the worst listed rank 491; not treated as a reliable maximum.
+max_vs_lists,review,2080|Thapathali Campus|Mechanical Engineering|full_fee|open,Reported maximum 2690 is below the worst listed rank 2834; not treated as a reliable maximum.
+max_vs_lists,review,2080|Thapathali Campus|Automobile Engineering|regular|open,Reported maximum 1189 is below the worst listed rank 1781; not treated as a reliable maximum.
+max_vs_lists,review,2080|Thapathali Campus|Industrial Engineering|full_fee|open,Reported maximum 6422 is below the worst listed rank 6671; not treated as a reliable maximum.
+max_vs_lists,review,"2080|Paschimanchal Campus (WRC), Pokhara|Electronics, Communication and Information Engineering|regular|open",Reported maximum 515 is below the worst listed rank 661; not treated as a reliable maximum.
+max_vs_lists,review,"2080|Paschimanchal Campus (WRC), Pokhara|Automobile Engineering|full_fee|open",Reported maximum 5409 is below the worst listed rank 6588; not treated as a reliable maximum.
+max_vs_lists,review,"2080|Paschimanchal Campus (WRC), Pokhara|Geomatics Engineering|full_fee|open",Reported maximum 6188 is below the worst listed rank 6712; not treated as a reliable maximum.
+max_vs_lists,review,"2080|Purwanchal Campus (ERC), Dharan|Civil Engineering|full_fee|open",Reported maximum 3389 is below the worst listed rank 3432; not treated as a reliable maximum.
+max_vs_lists,review,"2080|Purwanchal Campus (ERC), Dharan|Electronics, Communication and Information Engineering|regular|open",Reported maximum 796 is below the worst listed rank 1188; not treated as a reliable maximum.
+max_vs_lists,review,"2080|Purwanchal Campus (ERC), Dharan|Electronics, Communication and Information Engineering|full_fee|open",Reported maximum 2716 is below the worst listed rank 4777; not treated as a reliable maximum.
+max_vs_lists,review,"2080|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|full_fee|open",Reported maximum 6275 is below the worst listed rank 6707; not treated as a reliable maximum.
+max_vs_lists,review,"2080|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|regular|open",Reported maximum 3424 is below the worst listed rank 4956; not treated as a reliable maximum.
+max_vs_lists,review,"2080|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|full_fee|open",Reported maximum 5284 is below the worst listed rank 6707; not treated as a reliable maximum.
+max_vs_lists,review,"2081|Pulchowk Campus|Electronics, Communication and Information Engineering|full_fee|open",Reported maximum 421 is below the worst listed rank 530; not treated as a reliable maximum.
+max_vs_lists,review,2081|Pulchowk Campus|Chemical Engineering|full_fee|open,Reported maximum 1762 is below the worst listed rank 4801; not treated as a reliable maximum.
+max_vs_lists,review,"2081|Thapathali Campus|Electronics, Communication and Information Engineering|full_fee|open",Reported maximum 406 is below the worst listed rank 1000; not treated as a reliable maximum.
+max_vs_lists,review,2081|Thapathali Campus|Automobile Engineering|full_fee|open,Reported maximum 6256 is below the worst listed rank 6348; not treated as a reliable maximum.
+max_vs_lists,review,"2081|Paschimanchal Campus (WRC), Pokhara|Electrical Engineering|full_fee|open",Reported maximum 5308 is below the worst listed rank 6498; not treated as a reliable maximum.
+max_vs_lists,review,"2081|Paschimanchal Campus (WRC), Pokhara|Mechanical Engineering|full_fee|open",Reported maximum 1831 is below the worst listed rank 6440; not treated as a reliable maximum.
+max_vs_lists,review,"2081|Purwanchal Campus (ERC), Dharan|Civil Engineering|full_fee|open",Reported maximum 2950 is below the worst listed rank 3906; not treated as a reliable maximum.
+max_vs_lists,review,"2081|Purwanchal Campus (ERC), Dharan|Computer Engineering|regular|open",Reported maximum 498 is below the worst listed rank 504; not treated as a reliable maximum.
+max_vs_lists,review,"2081|Purwanchal Campus (ERC), Dharan|Computer Engineering|full_fee|open",Reported maximum 1535 is below the worst listed rank 2367; not treated as a reliable maximum.
+max_vs_lists,review,"2081|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|full_fee|open",Reported maximum 6353 is below the worst listed rank 6490; not treated as a reliable maximum.
+max_vs_lists,review,"2081|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|regular|open",Reported maximum 2204 is below the worst listed rank 4597; not treated as a reliable maximum.
+max_vs_lists,review,2082|Pulchowk Campus|Mechanical Engineering|full_fee|open,Reported maximum 844 is below the worst listed rank 1263; not treated as a reliable maximum.
+max_vs_lists,review,2082|Pulchowk Campus|Chemical Engineering|full_fee|open,Reported maximum 3806 is below the worst listed rank 4112; not treated as a reliable maximum.
+max_vs_lists,review,2082|Thapathali Campus|Automobile Engineering|full_fee|open,Reported maximum 5524 is below the worst listed rank 6616; not treated as a reliable maximum.
+max_vs_lists,review,2082|Thapathali Campus|Industrial Engineering|full_fee|open,Reported maximum 5729 is below the worst listed rank 6558; not treated as a reliable maximum.
+max_vs_lists,review,"2082|Paschimanchal Campus (WRC), Pokhara|Civil Engineering|full_fee|open",Reported maximum 4009 is below the worst listed rank 5127; not treated as a reliable maximum.
+max_vs_lists,review,"2082|Paschimanchal Campus (WRC), Pokhara|Electronics, Communication and Information Engineering|full_fee|open",Reported maximum 1960 is below the worst listed rank 2340; not treated as a reliable maximum.
+max_vs_lists,review,"2082|Paschimanchal Campus (WRC), Pokhara|Mechanical Engineering|regular|open",Reported maximum 819 is below the worst listed rank 1187; not treated as a reliable maximum.
+max_vs_lists,review,"2082|Paschimanchal Campus (WRC), Pokhara|Geomatics Engineering|regular|open",Reported maximum 872 is below the worst listed rank 1551; not treated as a reliable maximum.
+max_vs_lists,review,"2082|Purwanchal Campus (ERC), Dharan|Civil Engineering|full_fee|open",Reported maximum 6023 is below the worst listed rank 6560; not treated as a reliable maximum.
+max_vs_lists,review,"2082|Purwanchal Campus (ERC), Dharan|Architecture|full_fee|open",Reported maximum 5872 is below the worst listed rank 6563; not treated as a reliable maximum.
+max_vs_lists,review,"2082|Purwanchal Campus (ERC), Dharan|Electrical Engineering|full_fee|open",Reported maximum 6112 is below the worst listed rank 6563; not treated as a reliable maximum.
+max_vs_lists,review,"2082|Purwanchal Campus (ERC), Dharan|Electronics, Communication and Information Engineering|full_fee|open",Reported maximum 5115 is below the worst listed rank 6417; not treated as a reliable maximum.
+max_vs_lists,review,"2082|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|full_fee|open",Reported maximum 3459 is below the worst listed rank 6616; not treated as a reliable maximum.
+max_vs_lists,review,"2082|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|full_fee|open",Reported maximum 6182 is below the worst listed rank 6546; not treated as a reliable maximum.
+rank_reversal,review,2080|Pulchowk Campus|Civil Engineering|full_fee|open|list_4,list_4 (598) is better than list_3 (871); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2080|Pulchowk Campus|Electrical Engineering|regular|open|list_4,list_4 (453) is better than list_3 (602); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2080|Pulchowk Campus|Aerospace Engineering|full_fee|open|list_4,list_4 (1845) is better than list_3 (2430); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2080|Thapathali Campus|Civil Engineering|full_fee|open|list_4,list_4 (1458) is better than list_3 (1597); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2080|Thapathali Campus|Architecture|regular|open|list_4,list_4 (1063) is better than list_3 (1268); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2080|Thapathali Campus|Mechanical Engineering|regular|open|list_4,list_4 (516) is better than list_3 (705); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2080|Thapathali Campus|Automobile Engineering|regular|open|list_4,list_4 (1362) is better than list_3 (1781); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2080|Thapathali Campus|Automobile Engineering|full_fee|open|list_4,list_4 (5674) is better than list_3 (6582); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2080|Thapathali Campus|Industrial Engineering|full_fee|open|list_4,list_4 (5894) is better than list_2 (6671); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Paschimanchal Campus (WRC), Pokhara|Electronics, Communication and Information Engineering|regular|open|list_4",list_4 (547) is better than list_3 (661); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Paschimanchal Campus (WRC), Pokhara|Electronics, Communication and Information Engineering|full_fee|open|list_4",list_4 (2369) is better than list_3 (2914); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Paschimanchal Campus (WRC), Pokhara|Computer Engineering|regular|open|list_4",list_4 (152) is better than list_3 (262); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Paschimanchal Campus (WRC), Pokhara|Mechanical Engineering|regular|open|list_4",list_4 (1193) is better than list_3 (1216); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Paschimanchal Campus (WRC), Pokhara|Mechanical Engineering|regular|female_open|list_4",list_4 (1498) is better than list_3 (1633); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Paschimanchal Campus (WRC), Pokhara|Mechanical Engineering|full_fee|open|list_4",list_4 (4125) is better than list_3 (4309); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Paschimanchal Campus (WRC), Pokhara|Mechanical Engineering|full_fee|female_open|list_4",list_4 (5686) is better than list_3 (6118); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Paschimanchal Campus (WRC), Pokhara|Automobile Engineering|regular|open|list_4",list_4 (2166) is better than list_3 (3122); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Paschimanchal Campus (WRC), Pokhara|Automobile Engineering|regular|female_open|list_4",list_4 (2825) is better than list_3 (3193); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Paschimanchal Campus (WRC), Pokhara|Geomatics Engineering|full_fee|open|list_4",list_4 (5392) is better than list_3 (6712); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Civil Engineering|full_fee|open|list_4",list_4 (1986) is better than list_3 (3432); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Architecture|full_fee|open|list_4",list_4 (4603) is better than list_3 (5404); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Electrical Engineering|regular|open|list_4",list_4 (757) is better than list_3 (1432); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Electronics, Communication and Information Engineering|regular|open|list_4",list_4 (600) is better than list_3 (1188); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Electronics, Communication and Information Engineering|full_fee|open|list_4",list_4 (2369) is better than list_3 (4777); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Computer Engineering|regular|open|list_4",list_4 (398) is better than list_3 (578); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Computer Engineering|full_fee|open|list_4",list_4 (1542) is better than list_3 (2042); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|regular|open|list_4",list_4 (1440) is better than list_3 (2108); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|full_fee|open|list_4",list_4 (6427) is better than list_3 (6707); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|regular|open|list_4",list_4 (1981) is better than list_3 (4956); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2080|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|full_fee|open|list_4",list_4 (6403) is better than list_1 (6707); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Pulchowk Campus|Electronics, Communication and Information Engineering|full_fee|open|list_4",list_4 (378) is better than list_3 (530); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Pulchowk Campus|Electronics, Communication and Information Engineering|full_fee|female_open|list_4",list_4 (867) is better than list_3 (884); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2081|Pulchowk Campus|Chemical Engineering|regular|open|list_4,list_4 (857) is better than list_3 (1277); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2081|Thapathali Campus|Civil Engineering|regular|open|list_4,list_4 (623) is better than list_3 (650); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2081|Thapathali Campus|Architecture|regular|open|list_4,list_4 (1468) is better than list_3 (2112); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2081|Thapathali Campus|Architecture|full_fee|open|list_4,list_4 (3273) is better than list_3 (3735); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Thapathali Campus|Electronics, Communication and Information Engineering|regular|open|list_4",list_4 (255) is better than list_3 (257); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Thapathali Campus|Electronics, Communication and Information Engineering|full_fee|open|list_4",list_4 (378) is better than list_3 (1000); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2081|Thapathali Campus|Computer Engineering|full_fee|open|list_4,list_4 (251) is better than list_3 (397); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2081|Thapathali Campus|Mechanical Engineering|regular|open|list_4,list_4 (918) is better than list_3 (1009); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2081|Thapathali Campus|Automobile Engineering|full_fee|open|list_4,list_4 (4953) is better than list_3 (6348); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2081|Thapathali Campus|Automobile Engineering|full_fee|female_open|list_4,list_4 (5932) is better than list_3 (6440); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2081|Thapathali Campus|Industrial Engineering|full_fee|open|list_4,list_4 (6179) is better than list_2 (6402); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Paschimanchal Campus (WRC), Pokhara|Civil Engineering|regular|female_open|list_4",list_4 (908) is better than list_3 (933); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Paschimanchal Campus (WRC), Pokhara|Electrical Engineering|full_fee|open|list_4",list_4 (6447) is better than list_3 (6498); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Paschimanchal Campus (WRC), Pokhara|Electronics, Communication and Information Engineering|regular|open|list_4",list_4 (378) is better than list_3 (516); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Paschimanchal Campus (WRC), Pokhara|Electronics, Communication and Information Engineering|full_fee|open|list_4",list_4 (1188) is better than list_3 (2436); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Paschimanchal Campus (WRC), Pokhara|Mechanical Engineering|regular|open|list_4",list_4 (1020) is better than list_3 (1538); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Paschimanchal Campus (WRC), Pokhara|Mechanical Engineering|full_fee|open|list_4",list_4 (6393) is better than list_3 (6440); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Paschimanchal Campus (WRC), Pokhara|Geomatics Engineering|regular|open|list_4",list_4 (1130) is better than list_3 (1770); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Paschimanchal Campus (WRC), Pokhara|Geomatics Engineering|full_fee|open|list_4",list_4 (3252) is better than list_3 (5091); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Civil Engineering|regular|open|list_4",list_4 (922) is better than list_3 (1008); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Civil Engineering|full_fee|open|list_4",list_4 (3524) is better than list_3 (3906); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Electrical Engineering|regular|open|list_4",list_4 (1669) is better than list_3 (1807); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Computer Engineering|regular|open|list_4",list_4 (205) is better than list_3 (504); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Computer Engineering|regular|female_open|list_4",list_4 (363) is better than list_1 (747); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Computer Engineering|full_fee|open|list_4",list_4 (1640) is better than list_3 (2367); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|regular|open|list_2",list_2 (2234) is better than list_1 (2508); kept as published (list 2 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|regular|open|list_4",list_4 (2106) is better than list_3 (2430); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|full_fee|open|list_4",list_4 (5823) is better than list_2 (6490); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|regular|open|list_4",list_4 (3042) is better than list_3 (4597); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2081|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|full_fee|open|list_4",list_4 (5362) is better than list_1 (6245); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Pulchowk Campus|Civil Engineering|full_fee|open|list_4,list_4 (778) is better than list_3 (985); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Pulchowk Campus|Architecture|full_fee|open|list_4,list_4 (1429) is better than list_3 (2498); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Pulchowk Campus|Electrical Engineering|regular|open|list_4,list_4 (233) is better than list_3 (393); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Pulchowk Campus|Electrical Engineering|full_fee|open|list_4,list_4 (841) is better than list_3 (1319); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Pulchowk Campus|Mechanical Engineering|regular|open|list_4,list_4 (324) is better than list_3 (387); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Pulchowk Campus|Mechanical Engineering|full_fee|open|list_4,list_4 (700) is better than list_3 (1263); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Pulchowk Campus|Aerospace Engineering|full_fee|open|list_4,list_4 (534) is better than list_3 (1933); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Pulchowk Campus|Chemical Engineering|regular|open|list_4,list_4 (587) is better than list_2 (881); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Pulchowk Campus|Chemical Engineering|full_fee|open|list_4,list_4 (2871) is better than list_3 (4112); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Thapathali Campus|Civil Engineering|regular|open|list_4,list_4 (518) is better than list_3 (572); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Thapathali Campus|Civil Engineering|full_fee|open|list_4,list_4 (1725) is better than list_3 (1897); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Thapathali Campus|Architecture|full_fee|open|list_4,list_4 (3257) is better than list_3 (3826); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Thapathali Campus|Electronics, Communication and Information Engineering|regular|open|list_4",list_4 (266) is better than list_3 (356); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Thapathali Campus|Electronics, Communication and Information Engineering|full_fee|open|list_4",list_4 (534) is better than list_3 (901); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Thapathali Campus|Mechanical Engineering|regular|open|list_4,list_4 (451) is better than list_3 (614); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Thapathali Campus|Mechanical Engineering|full_fee|open|list_4,list_4 (1630) is better than list_3 (2424); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Thapathali Campus|Automobile Engineering|regular|open|list_4,list_4 (1135) is better than list_3 (1784); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Thapathali Campus|Automobile Engineering|full_fee|open|list_4,list_4 (4550) is better than list_3 (6616); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,2082|Thapathali Campus|Industrial Engineering|full_fee|open|list_4,list_4 (5011) is better than list_3 (6558); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Paschimanchal Campus (WRC), Pokhara|Civil Engineering|regular|open|list_4",list_4 (631) is better than list_3 (972); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Paschimanchal Campus (WRC), Pokhara|Civil Engineering|full_fee|open|list_4",list_4 (2486) is better than list_3 (5127); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Paschimanchal Campus (WRC), Pokhara|Electrical Engineering|full_fee|open|list_4",list_4 (4046) is better than list_3 (4129); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Paschimanchal Campus (WRC), Pokhara|Electronics, Communication and Information Engineering|regular|open|list_4",list_4 (309) is better than list_3 (561); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Paschimanchal Campus (WRC), Pokhara|Electronics, Communication and Information Engineering|full_fee|open|list_4",list_4 (1547) is better than list_3 (2340); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Paschimanchal Campus (WRC), Pokhara|Mechanical Engineering|regular|open|list_4",list_4 (684) is better than list_3 (1187); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Paschimanchal Campus (WRC), Pokhara|Mechanical Engineering|full_fee|open|list_4",list_4 (3404) is better than list_3 (4561); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Paschimanchal Campus (WRC), Pokhara|Geomatics Engineering|regular|open|list_4",list_4 (872) is better than list_3 (1551); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Civil Engineering|regular|open|list_4",list_4 (962) is better than list_3 (1662); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Civil Engineering|full_fee|open|list_4",list_4 (6217) is better than list_3 (6560); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Architecture|full_fee|open|list_4",list_4 (6512) is better than list_1 (6563); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Electrical Engineering|regular|open|list_4",list_4 (1022) is better than list_3 (1583); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Electronics, Communication and Information Engineering|regular|open|list_3",list_3 (1768) is better than list_2 (2684); kept as published (list 3 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Electronics, Communication and Information Engineering|regular|open|list_4",list_4 (1594) is better than list_3 (1768); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Electronics, Communication and Information Engineering|full_fee|open|list_4",list_4 (4093) is better than list_3 (6417); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Computer Engineering|regular|open|list_4",list_4 (206) is better than list_3 (618); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Computer Engineering|full_fee|open|list_4",list_4 (2477) is better than list_3 (2644); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|regular|open|list_4",list_4 (1591) is better than list_3 (1887); kept as published (list 4 may be a different round type). Manual review.
+rank_reversal,review,"2082|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|full_fee|open|list_4",list_4 (6080) is better than list_2 (6616); kept as published (list 4 may be a different round type). Manual review.
+missing_phase,info,2080|Pulchowk Campus|Civil Engineering|regular,"No open-list figure for: list_3, list_4 (unreported in source or not extracted)"
+missing_phase,info,2080|Pulchowk Campus|Architecture|full_fee,No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,"2080|Pulchowk Campus|Electronics, Communication and Information Engineering|regular","No open-list figure for: list_3, list_4 (unreported in source or not extracted)"
+missing_phase,info,"2080|Pulchowk Campus|Electronics, Communication and Information Engineering|full_fee",No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2080|Pulchowk Campus|Computer Engineering|regular,"No open-list figure for: list_3, list_4 (unreported in source or not extracted)"
+missing_phase,info,2080|Pulchowk Campus|Computer Engineering|full_fee,No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2080|Pulchowk Campus|Chemical Engineering|regular,No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2080|Thapathali Campus|Computer Engineering|regular,No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2080|Thapathali Campus|Industrial Engineering|full_fee,No open-list figure for: list_3 (unreported in source or not extracted)
+missing_phase,info,"2080|Paschimanchal Campus (WRC), Pokhara|Automobile Engineering|full_fee","No open-list figure for: list_2, list_3 (unreported in source or not extracted)"
+missing_phase,info,"2080|Paschimanchal Campus (WRC), Pokhara|Geomatics Engineering|regular",No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,"2080|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|full_fee","No open-list figure for: list_2, list_3 (unreported in source or not extracted)"
+missing_phase,info,2080|Chitwan Engineering Campus|Architecture|regular,No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2080|Chitwan Engineering Campus|Architecture|full_fee,No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2081|Pulchowk Campus|Architecture|regular,No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2081|Pulchowk Campus|Architecture|full_fee,No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,"2081|Pulchowk Campus|Electronics, Communication and Information Engineering|regular",No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2081|Pulchowk Campus|Computer Engineering|regular,"No open-list figure for: list_2, list_3, list_4 (unreported in source or not extracted)"
+missing_phase,info,2081|Pulchowk Campus|Aerospace Engineering|regular,No open-list figure for: list_2 (unreported in source or not extracted)
+missing_phase,info,2081|Thapathali Campus|Industrial Engineering|full_fee,No open-list figure for: list_3 (unreported in source or not extracted)
+missing_phase,info,"2081|Purwanchal Campus (ERC), Dharan|Architecture|regular",No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,"2081|Purwanchal Campus (ERC), Dharan|Architecture|full_fee",No open-list figure for: list_3 (unreported in source or not extracted)
+missing_phase,info,"2081|Purwanchal Campus (ERC), Dharan|Electrical Engineering|full_fee",No open-list figure for: list_3 (unreported in source or not extracted)
+missing_phase,info,"2081|Purwanchal Campus (ERC), Dharan|Electronics, Communication and Information Engineering|regular",No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,"2081|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|full_fee",No open-list figure for: list_3 (unreported in source or not extracted)
+missing_phase,info,"2081|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|full_fee","No open-list figure for: list_2, list_3 (unreported in source or not extracted)"
+missing_phase,info,2082|Pulchowk Campus|Civil Engineering|regular,No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2082|Pulchowk Campus|Architecture|regular,"No open-list figure for: list_3, list_4 (unreported in source or not extracted)"
+missing_phase,info,"2082|Pulchowk Campus|Electronics, Communication and Information Engineering|regular","No open-list figure for: list_3, list_4 (unreported in source or not extracted)"
+missing_phase,info,"2082|Pulchowk Campus|Electronics, Communication and Information Engineering|full_fee",No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2082|Pulchowk Campus|Computer Engineering|regular,"No open-list figure for: list_2, list_3, list_4 (unreported in source or not extracted)"
+missing_phase,info,2082|Pulchowk Campus|Computer Engineering|full_fee,No open-list figure for: list_3 (unreported in source or not extracted)
+missing_phase,info,2082|Pulchowk Campus|Aerospace Engineering|regular,"No open-list figure for: list_2, list_3, list_4 (unreported in source or not extracted)"
+missing_phase,info,2082|Pulchowk Campus|Chemical Engineering|regular,No open-list figure for: list_3 (unreported in source or not extracted)
+missing_phase,info,2082|Thapathali Campus|Industrial Engineering|regular,"No open-list figure for: list_3, list_4 (unreported in source or not extracted)"
+missing_phase,info,"2082|Paschimanchal Campus (WRC), Pokhara|Electrical Engineering|regular",No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,"2082|Paschimanchal Campus (WRC), Pokhara|Computer Engineering|regular",No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,"2082|Purwanchal Campus (ERC), Dharan|Architecture|regular",No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,"2082|Purwanchal Campus (ERC), Dharan|Architecture|full_fee","No open-list figure for: list_2, list_3 (unreported in source or not extracted)"
+missing_phase,info,"2082|Purwanchal Campus (ERC), Dharan|Mechanical Engineering|full_fee",No open-list figure for: list_3 (unreported in source or not extracted)
+missing_phase,info,"2082|Purwanchal Campus (ERC), Dharan|Agricultural Engineering|full_fee","No open-list figure for: list_2, list_3, list_4 (unreported in source or not extracted)"
+missing_phase,info,2082|Chitwan Engineering Campus|Architecture|regular,No open-list figure for: list_4 (unreported in source or not extracted)
+missing_phase,info,2082|Chitwan Engineering Campus|Architecture|full_fee,"No open-list figure for: list_2, list_3, list_4 (unreported in source or not extracted)"
+program_presence,review,"Paschimanchal Campus (WRC), Pokhara|Automobile Engineering","No records for year(s) 2081, 2082. Cannot tell from this source whether the program was not offered, was cancelled, or was simply not extracted."
+program_presence,review,Chitwan Engineering Campus|Architecture,"No records for year(s) 2081. Cannot tell from this source whether the program was not offered, was cancelled, or was simply not extracted."
+coverage,warning,2083,No 2083 B.S. cutoff records. The cycle was in progress at research time; no lists were obtained.
+coverage,warning,Chitwan Engineering Campus,"Only Architecture appears in the source (2080: lists 1-3 each category; 2081: none; 2082: partial). Other Chitwan programs, if offered, are not covered."
+coverage,warning,all,"Seat counts, vacancies and publication dates are not in the source; fields are blank, not zero."
+coverage,warning,all,It is not stated whether the figures are overall entrance ranks or category merit ranks; treated as published cutoff ranks and the overall_entrance_rank column is left blank.
+coverage,warning,Source A/B,Scribd compilations could not be read by tooling; no direct cross-check of 2081 against Source B was possible.

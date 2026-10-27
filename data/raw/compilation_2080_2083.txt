@@ -1,0 +1,146 @@
+Year-wise IOE cutoff ranks (2080–2083 B.S.)
+Notation: R = Regular, FF = Full Fee, F = Female Open quota. Within each entry, ranks are listed in the order reported for the admission rounds. A dash means the source did not report a value. These are secondary-source figures, not independently verified final admission outcomes. 
+Universities And Colleges+2
+
+2080 B.S.
+Source: IOE Cutoff Rank 2080
+Pulchowk Campus
+- Civil: R — 231 (F 503), 246, –; FF — 610 (F 635), 795, 871, 598; reported maximum 742.
+- Architecture: R — 724, 799, 811, 823; reported maximum 913. FF — 1235, 1335, 1392; maximum 1731.
+- Electrical: R — 504 (F 745), 544 (F 943), 602, 453; maximum 607. FF — 1303 (F 1306), 1633, 1731, 1841; maximum 2309.
+- Electronics, Communication and Information: R — 125 (F 229), 133 (F 242), –; maximum 32 as printed in the source. FF — 365 (F 534), 406, 422; maximum 435.
+- Computer: R — 29 (F 139), 30, –. FF — 209 (F 328), 233, 244; maximum 221.
+- Mechanical: R — 351 (F 439), 357, 386, 421. FF — 939, 1242, 1424, 1441; maximum 1805.
+- Aerospace: R — 524 (F 773), 557, 558, 1089. FF — 1853, 2337, 2430, 1845; maximum 2508.
+- Chemical: R — 1028, 1273, 1273, –. FF — 3125, 3968, 4466, 4773; maximum 5686.
+Thapathali Campus
+- Civil: R — 273 (F 335), 378 (F 474), 410 (F 618), 460 (F 635); maximum 541. FF — 937, 1274, 1597, 1458; maximum 1647.
+- Architecture: R — 857, 1152, 1268, 1063; maximum 1095. FF — 1707, 1977, 2260, 2682; maximum 3221.
+- Electronics, Communication and Information: R — 221 (F 498), 300, 344, 345; maximum 650. FF — 629, 852, 1085, 1261; maximum 1804.
+- Computer: R — 80 (F 139), 96 (F 229), 104, –; maximum 152. FF — 324 (F 328), 435 (F 484), 485 (F 693), 491; maximum 455.
+- Mechanical: R — 488, 632, 705, 516; maximum 747. FF — 1404, 1916, 2519, 2834; maximum 2690.
+- Automobile: R — 1600 (F 1623), 1645 (F 1924), 1781 (F 2823), 1362; maximum 1189. FF — 3834, 5279, 6582, 5674; maximum 6588.
+- Industrial: R — 1445, 1706, 1913, 1981; maximum 2318. FF — 4965, 6671, –, 5894; maximum 6422.
+Paschimanchal Campus (WRC), Pokhara
+- Civil: R — 460 (F 591), 546 (F 618), 610, 723 (F 768); maximum 936 (F 986). FF — 1528, 1787, 2203, 2336; maximum 3025.
+- Electrical: R — 757 (F 943), 870 (F 1028), 1149 (F 1925), 1345; maximum 1388. FF — 2470, 3161, 3960, 4716; maximum 6433.
+- Electronics, Communication and Information: R — 514, 609 (F 671), 661, 547; maximum 515. FF — 1870, 2271, 2914, 2369; maximum 3164.
+- Computer: R — 191 (F 496), 254, 262, 152; maximum 305. FF — 717 (F 950), 814 (F 975), 886, 897; maximum 908.
+- Mechanical: R — 1025 (F 1039), 1173 (F 1382), 1216 (F 1633), 1193 (F 1498); maximum 1524. FF — 2714 (F 3009), 3294 (F 4794), 4309 (F 6118), 4125 (F 5686); maximum 5409.
+- Automobile: R — 2369 (F 2823), 2709 (F 2825), 3122 (F 3193), 2166 (F 2825); maximum 3831. FF — 6138, –, –, 6588; maximum 5409.
+- Geomatics: R — 1324, 1416 (F 2299), 1909, –. FF — 3108, 5239, 6712, 5392; maximum 6188.
+Purwanchal Campus (ERC), Dharan
+- Civil: R — 828 (F 986), 969 (F 1278), 1055 (F 1327), 1082; maximum 1238 (F 1433). FF — 2052, 2703, 3432, 1986; maximum 3389.
+- Architecture: R — 1998, 2269, 2385, 2455; maximum 2706. FF — 4142, 4803, 5404, 4603; maximum 6551.
+- Electrical: R — 1196, 1345, 1432, 757 (F 1363); maximum 1512. FF — 3449, 4024, 4495, 4716; maximum 6020.
+- Electronics, Communication and Information: R — 1085, 1174, 1188, 600 (F 1531); maximum 796 (F 2539). FF — 3125, 3743, 4777, 2369; maximum 2716.
+- Computer: R — 456, 560 (F 786), 578 (F 867), 398; maximum 644. FF — 1477 (F 1866), 1810 (F 2313), 2042 (F 2359), 1542; maximum 2126.
+- Mechanical: R — 1591 (F 1849), 1929, 2108 (F 3185), 1440; maximum 3985. FF — 4677, 6392, 6707, 6427; maximum 6275.
+- Agriculture: R — 2735 (F 3089), 3582, 4956, 1981; maximum 3424. FF — 6707, –, –, 6403; maximum 5284.
+Chitwan Engineering Campus
+- Architecture: R — 2082, 2206, 2218. FF — 4339, 5997, 6551.
+
+Source for the complete 2080 figures: 
+Universities And Colleges
+
+2081 B.S.
+Source: 2080–2082 historical cutoff compilation
+Pulchowk Campus
+- Civil: R — 285 (F 502), 300, 303, 307; maximum 314. FF — 664 (F 718), 707 (F 780), 749, 775; maximum 1151.
+- Architecture: R — 848, 852, 860; FF — 1718, 1859, 1861; maximum 1918.
+- Electrical: R — 518, 531, 535, 557. FF — 1379, 1643 (F 1660), 1884, 2266; maximum 2431.
+- Electronics, Communication and Information: R — 94 (F 395), 102, 110. FF — 410 (F 772), 441 (F 819), 530 (F 884), 378 (F 867); maximum 421.
+- Computer: R — 34 (F 62), followed by unreported rounds. FF — 174 (F 214), 204 (F 370), 206 (F 386), 210.
+- Mechanical: R — 449 (F 509), 450, 524, 1701. FF — 1049 (F 1344), 1189 (F 1642), 1309 (F 2139), 1649; maximum 1784.
+- Aerospace: R — 393, –, 444, 449. FF — 1618, 1951, 2154, 2385.
+- Chemical: R — 809 (F 870), 1242, 1277, 857. FF — 3028, 4111, 4563, 4801; maximum 1762 as printed in the source.
+Thapathali Campus
+- Civil: R — 278 (F 461), 454 (F 534), 650 (F 790), 623 (F 797); maximum 680. FF — 1032, 1290, 1412, 1461; maximum 1820.
+- Architecture: R — 860, 1852, 2112, 1468. FF — 2262, 3117, 3735, 3273; maximum 4182.
+- Electronics, Communication and Information: R — 149 (F 186), 220 (F 395), 257 (F 651), 255. FF — 708 (F 884), 961 (F 1077), 1000 (F 1095), 378 (F 1169); maximum 406.
+- Computer: R — 76 (F 105), 100 (F 120), 140 (F 141), 147; maximum 163. FF — 266 (F 370), 362 (F 482), 397 (F 622), 251 (F 761).
+- Mechanical: R — 480, 712, 1009, 918 (F 1389); maximum 1013. FF — 1430 (F 1673), 1995 (F 2139), 2292, 2952; maximum 4310.
+- Automobile: R — 1084 (F 1775), 1994, 2546, 2662 (F 4637); maximum 2813. FF — 4478 (F 4637), 5495 (F 5932), 6348 (F 6440), 4953 (F 5932); maximum 6256.
+- Industrial: R — 1540, 2015, 2605, 4132. FF — 5923, 6402, –, 6179.
+Paschimanchal Campus (WRC), Pokhara
+- Civil: R — 569 (F 586), 698, 749 (F 933), 856 (F 908); maximum 911. FF — 1842, 2232, 2586, 2698; maximum 3642.
+- Electrical: R — 991 (F 1072), 1272, 1356, 1435; maximum 1742. FF — 3750, 5170, 6498, 6447; maximum 5308.
+- Electronics, Communication and Information: R — 423, 462, 516, 378; maximum 953. FF — 1824, 2284, 2436, 1188; maximum 4035.
+- Computer: R — 114 (F 141), 140, 165, 194 (F 217); maximum 207. FF — 590 (F 662), 688 (F 761), 753 (F 772), 991; maximum 1491.
+- Mechanical: R — 1096, 1255 (F 1347), 1538, 1020. FF — 3350, 5304, 6440, 6393; maximum 1831 as printed.
+- Geomatics: R — 1459, 1606, 1770, 1130; maximum 1951. FF — 4192, 4914, 5091, 3252; maximum 6442.
+Purwanchal Campus (ERC), Dharan
+- Civil: R — 878, 941, 1008, 922; maximum 1455. FF — 2833, 3436, 3906, 3524; maximum 2950 as printed.
+- Architecture: R — 2525, 2733, 2771. FF — 4779, 5945, –, 6125; maximum 6473.
+- Electrical: R — 1277, 1553, 1807, 1669; maximum 1983. FF — 4532, 6404, –, 6447.
+- Electronics, Communication and Information: R — 1156, 1255, 1388; maximum 2664 (F). FF — 3325, 5187, 6311, 6439.
+- Computer: R — 375 (F 747), 437, 504, 205 (F 363); maximum 498. FF — 1664, 2103, 2367, 1640; maximum 1535 as printed.
+- Mechanical: R — 2508, 2234, 2430, 2106 (F 3072); maximum 2849. FF — 6418, 6490, –, 5823; maximum 6353.
+- Agriculture: R — 3532, 4065, 4597, 3042; maximum 2204 as printed. FF — 6245, –, –, 5362.
+The 2081 compilation has incomplete Chitwan Engineering Campus entries in the table I could retrieve. I would not fill those gaps by guessing. 
+Aerospace+1
+
+2082 B.S.
+Source: 2082 cutoff ranks compilation and PEA's 2082 cutoff document.
+Pulchowk Campus
+- Civil: R — 318 (F 484), 331 (F 491), 341. FF — 787 (F 874), 981, 985, 778; maximum 997.
+- Architecture: R — 1270, 1285. FF — 2214, 2413, 2498, 1429.
+- Electrical: R — 370 (F 843), 391 (F 1400), 393, 233. FF — 1009 (F 1638), 1230 (F 1941), 1319 (F 2110), 841.
+- Electronics, Communication and Information: R — 84 (F 468), 87. FF — 330 (F 824), 356, 376.
+- Computer: R — 27 (F 40). FF — 179 (F 389), 193, 196.
+- Mechanical: R — 334 (F 886), 373, 387, 324. FF — 943 (F 1087), 1181 (F 1268), 1263 (F 1921), 700; maximum 844.
+- Aerospace: R — 386. FF — 1670, 1868, 1933, 534.
+- Chemical: R — 841, 881, 587. FF — 2637, 3635, 4112, 2871; maximum 3806.
+Thapathali Campus
+- Civil: R — 387, 522, 572 (F 828), 518 (F 1040); maximum 760. FF — 1200, 1564 (F 1717), 1897 (F 2248), 1725; maximum 2132.
+- Architecture: R — 1018, 1578, 1796, 1886; maximum 1926. FF — 2581, 3433, 3826, 3257; maximum 5581.
+- Electronics, Communication and Information: R — 224, 321 (F 628), 356 (F 936), 266; maximum 509. FF — 718 (F 992), 838 (F 1018), 901 (F 1087), 534 (F 1918); maximum 1311.
+- Computer: R — 75 (F 269), 105 (F 507), 112 (F 510), 124; maximum 143. FF — 273 (F 468), 362 (F 616), 419 (F 814), 421 (F 919); maximum column reports 5623 (F).
+- Mechanical: R — 463 (F 676), 590 (F 916), 614, 451; maximum 645. FF — 1860, 2198 (F 2266), 2424, 1630 (F 2557); maximum 3106.
+- Automobile: R — 1096 (F 1746), 1737 (F 2498), 1784, 1135; maximum 2294. FF — 4706, 5943, 6616, 4550; maximum 5524.
+- Industrial: R — 1665, 1877; maximum 2142. FF — 4724, 6348, 6558, 5011; maximum 5729.
+Paschimanchal Campus (WRC), Pokhara
+- Civil: R — 693 (F 874), 842 (F 1140), 972, 631 (F 1548); maximum 1477. FF — 2448, 3411, 5127, 2486; maximum 4009.
+- Electrical: R — 697 (F 1619), 790 (F 1651), 793 (F 1743); maximum 907. FF — 2988, 3555, 4129, 4046; maximum 4508.
+- Electronics, Communication and Information: R — 408 (F 581), 492, 561, 309. FF — 1703, 2073, 2340, 1547; maximum 1960.
+- Computer: R — 164, 257, 282; maximum 295. FF — 647 (F 664), 942 (F 1169), 1053 (F 1223), 1094 (F 1405); maximum 1156.
+- Mechanical: R — 916, 1096, 1187, 684; maximum 819. FF — 3378, 4296, 4561, 3404; maximum 5943.
+- Geomatics: R — 1291, 1487, 1551, 872; maximum 872. FF — 4020, 5323, 6278, 6422; maximum 6511.
+Purwanchal Campus (ERC), Dharan
+- Civil: R — 1017 (F 1463), 1350, 1662, 962; maximum 1678. FF — 3821, 5857, 6560, 6217; maximum 6023.
+- Architecture: R — 3321, 4037, 4951. FF — 6563, –, –, 6512; maximum 5872.
+- Electrical: R — 1258 (F 1400), 1492, 1583, 1022. FF — 4595, 6378, 6447, 6563; maximum 6112.
+- Electronics, Communication and Information: R — 942 (F 1608), 2684, 1768, 1594. FF — 3184, 4791, 6417, 4093; maximum 5115.
+- Computer: R — 384 (F 619), 529, 618, 206; maximum 639. FF — 1598 (F 1605), 2046, 2644, 2477; maximum 2942.
+- Mechanical: R — 1592 (F 1915), 1721 (F 1921), 1887, 1591 (F 2350). FF — 4953 (F 5518), 6616, –, 6080; maximum 3459 as printed.
+- Agriculture: R — 3003, 3194, 3237, 3917. FF — 6546; maximum 6182.
+Chitwan Engineering Campus
+- Architecture: R — 2339, 3826, 3877. FF — 6398.
+
+Important: The source's "maximum rank" figures sometimes conflict with the preceding rounds or appear inconsistent with their numerical progression. Treat those values as source-reported figures requiring verification, not automatically as confirmed final closing ranks. 
+Aerospace+2
+
+2083 B.S.
+I have not verified a complete 2083 B.S. cutoff dataset across all five constituent campuses and admission rounds. Rather than inventing figures, use this section in the website's research prompt:
+- Pulchowk Campus: Obtain official 2083 Regular and Full Fee admission lists for all offered programs.
+- Thapathali Campus: Obtain official admission lists and subsequent vacancy rounds.
+- Paschimanchal Campus: Obtain all published admission lists and category-wise ranks.
+- Purwanchal Campus: Obtain all published admission lists and category-wise ranks.
+- Chitwan Engineering Campus: Obtain the program-wise admission lists, including Architecture and any other programs offered.
+- All campuses: Record the first list, subsequent lists, final verified admission outcomes, seat counts, vacancies, quota-specific ranks and source URLs.
+Start research at the IOE admission portal and verify results against the respective campus websites.
+Important instructions to attach to your website prompt
+Use the following historical cutoff data as preliminary seed data for 2080, 2081 and 2082 B.S. The values are transcribed from secondary cutoff compilations and have not all been independently verified.
+
+Keep every year separate. Store admission round, campus, program, admission category, merit category, rank, source URL and verification status for every record.
+
+Do not treat every reported maximum rank as the final confirmed cutoff. Some source figures are inconsistent or potentially affected by formatting or transcription errors.
+
+Before using the data to predict admission chances:
+1. Verify the figures against official campus admission lists.
+2. Preserve the original source values.
+3. Flag contradictory, missing or suspicious values.
+4. Research the 2083 B.S. admission cycle independently.
+5. Display unverified records as provisional.
+6. Never fabricate missing cutoffs or claim that the dataset is complete when it is not.
+Use historical trends to estimate admission possibilities, not to guarantee admission.

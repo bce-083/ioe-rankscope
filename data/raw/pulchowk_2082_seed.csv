@@ -1,0 +1,17 @@
+program,category,list_1,list_2,list_3,list_4,max_reported
+Civil Engineering,regular,318,331,341,,
+Civil Engineering,full_fee,787,981,985,778,997
+Architecture,regular,1270,1285,,,
+Architecture,full_fee,2214,2413,2498,1429,
+Electrical Engineering,regular,370,391,393,233,
+Electrical Engineering,full_fee,1009,1230,1319,841,
+"Electronics, Communication and Information Engineering",regular,84,87,,,
+"Electronics, Communication and Information Engineering",full_fee,330,356,376,,
+Computer Engineering,regular,27,,,,
+Computer Engineering,full_fee,179,193,,196,
+Mechanical Engineering,regular,334,373,387,324,
+Mechanical Engineering,full_fee,943,1181,1263,700,844
+Aerospace Engineering,regular,386,,,,
+Aerospace Engineering,full_fee,1670,1868,1933,534,
+Chemical Engineering,regular,841,881,,587,
+Chemical Engineering,full_fee,2637,3635,4112,2871,3806
