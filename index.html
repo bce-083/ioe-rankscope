@@ -1,0 +1,756 @@
+<div id="ioe-root"></div>
+<style>
+  #ioe-root {
+    --paper: #F4F0E4;
+    --blueprint: #0E3C63;
+    --line: rgba(244,240,228,0.28);
+    --brass: #C08A2E;
+    --brass-light: #E0B45C;
+    --ink: #14202B;
+    --safe: #3F7D5C;
+    --safe-bg: #E3EEE6;
+    --moderate: #B8862B;
+    --moderate-bg: #F5EAD3;
+    --reach: #A34432;
+    --reach-bg: #F3E1DB;
+    --muted: #8B93A0;
+    --muted-bg: #EDEBE2;
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    background-image:
+      linear-gradient(rgba(14,60,99,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(14,60,99,0.05) 1px, transparent 1px);
+    background-size: 26px 26px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+  }
+  #ioe-root * { box-sizing: border-box; }
+  #ioe-root .wrap { max-width: 940px; margin: 0 auto; padding: 0 0 48px; }
+
+  #ioe-root .hero {
+    background: var(--blueprint);
+    color: var(--paper);
+    padding: 34px 28px 28px;
+    position: relative;
+    background-image:
+      linear-gradient(rgba(244,240,228,0.09) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(244,240,228,0.09) 1px, transparent 1px);
+    background-size: 18px 18px;
+    border-bottom: 3px solid var(--brass);
+  }
+  #ioe-root .hero-eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-size: 11px;
+    color: var(--brass-light);
+    margin: 0 0 10px;
+  }
+  #ioe-root .hero h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 1.15;
+    margin: 0 0 10px;
+    max-width: 36ch;
+  }
+  #ioe-root .hero p {
+    font-size: 14px;
+    line-height: 1.55;
+    color: rgba(244,240,228,0.82);
+    max-width: 58ch;
+    margin: 0;
+  }
+
+  #ioe-root .panel {
+    margin: -18px 24px 0;
+    background: #fff;
+    border: 1px solid rgba(14,60,99,0.18);
+    border-radius: 8px;
+    padding: 18px 20px;
+    position: relative;
+    box-shadow: 0 6px 18px rgba(14,60,99,0.12);
+  }
+  #ioe-root .panel-corner {
+    position: absolute;
+    top: -1px; left: -1px;
+    width: 14px; height: 14px;
+    border-top: 3px solid var(--brass);
+    border-left: 3px solid var(--brass);
+  }
+
+  #ioe-root .mode-toggle {
+    display: inline-flex;
+    border: 1.5px solid rgba(14,60,99,0.3);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  #ioe-root .mode-toggle button {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    background: #fff;
+    color: var(--blueprint);
+    border: none;
+    padding: 9px 16px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  #ioe-root .mode-toggle button.active { background: var(--blueprint); color: var(--paper); }
+  #ioe-root .mode-toggle button:not(.active):hover { background: #F1EEE3; }
+
+  #ioe-root .row { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-end; }
+  #ioe-root .field { flex: 1; min-width: 150px; }
+  #ioe-root .field.wide { min-width: 240px; flex: 1.6; }
+  #ioe-root label {
+    display: block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--blueprint);
+    margin-bottom: 6px;
+  }
+  #ioe-root input[type=number], #ioe-root input[type=text], #ioe-root select {
+    width: 100%;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 17px;
+    padding: 9px 10px;
+    border: 1.5px solid rgba(14,60,99,0.35);
+    border-radius: 5px;
+    background: #FBFAF6;
+    color: var(--ink);
+  }
+  #ioe-root input[type=text] { font-size: 14px; }
+  #ioe-root input:focus, #ioe-root select:focus {
+    outline: 2px solid var(--brass);
+    outline-offset: 1px;
+    border-color: var(--brass);
+  }
+  #ioe-root .btn {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    background: var(--brass);
+    color: #fff;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  #ioe-root .btn:hover { background: var(--brass-light); }
+  #ioe-root .btn:focus-visible { outline: 2px solid var(--blueprint); outline-offset: 2px; }
+  #ioe-root .btn-ghost {
+    background: transparent;
+    color: var(--blueprint);
+    border: 1.5px solid rgba(14,60,99,0.3);
+  }
+  #ioe-root .btn-ghost:hover { background: #F1EEE3; }
+
+  #ioe-root .hint { font-size: 11.5px; color: #5a6672; margin-top: 10px; line-height: 1.5; }
+  #ioe-root .marks-estimate {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    color: var(--blueprint);
+    background: #F1EEE3;
+    border: 1px dashed rgba(14,60,99,0.3);
+    border-radius: 5px;
+    padding: 8px 10px;
+    margin-top: 10px;
+    display: none;
+  }
+
+  #ioe-root .campus-select {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px;
+  }
+  #ioe-root .chip {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: 1.5px solid rgba(14,60,99,0.3);
+    background: #fff;
+    color: var(--blueprint);
+    cursor: pointer;
+    user-select: none;
+  }
+  #ioe-root .chip.on { background: var(--blueprint); color: var(--paper); border-color: var(--blueprint); }
+
+  #ioe-root .legend {
+    display: flex; flex-wrap: wrap; gap: 14px;
+    margin: 22px 24px 0;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: #5a6672;
+  }
+  #ioe-root .legend span { display: inline-flex; align-items: center; gap: 5px; }
+  #ioe-root .legend i { width: 9px; height: 9px; border-radius: 2px; display: inline-block; }
+
+  #ioe-root .partitions { margin: 18px 24px 0; display: flex; flex-direction: column; gap: 18px; }
+
+  #ioe-root .partition {
+    background: #fff;
+    border: 1px solid rgba(14,60,99,0.18);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  #ioe-root .partition-head {
+    background: var(--blueprint);
+    color: var(--paper);
+    padding: 10px 16px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  #ioe-root .partition-head h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 16.5px;
+    font-weight: 600;
+    margin: 0;
+  }
+  #ioe-root .partition-head .count {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--brass-light);
+  }
+
+  #ioe-root .prow {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 2px 14px;
+    padding: 12px 16px;
+    border-top: 1px solid rgba(14,60,99,0.1);
+    align-items: center;
+  }
+  #ioe-root .prow:first-of-type { border-top: none; }
+  #ioe-root .prow-title { font-weight: 600; font-size: 14.5px; grid-column: 1; }
+  #ioe-root .prow-sub {
+    font-size: 11.5px; color: #5a6672; grid-column: 1;
+    font-family: 'IBM Plex Mono', monospace;
+  }
+  #ioe-root .badge {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  #ioe-root .badge.safe { background: var(--safe-bg); color: var(--safe); }
+  #ioe-root .badge.moderate { background: var(--moderate-bg); color: var(--moderate); }
+  #ioe-root .badge.reach { background: var(--reach-bg); color: var(--reach); }
+  #ioe-root .badge.out { background: var(--muted-bg); color: var(--muted); }
+
+  #ioe-root .scale {
+    grid-column: 1 / -1;
+    margin-top: 6px;
+    height: 6px;
+    background: #EDE9DC;
+    border-radius: 3px;
+    position: relative;
+    display: flex;
+  }
+  #ioe-root .scale i {
+    height: 100%;
+    display: block;
+  }
+  #ioe-root .scale i.l1 { background: var(--safe); border-radius: 3px 0 0 3px; }
+  #ioe-root .scale i.l2 { background: var(--moderate); }
+  #ioe-root .scale i.l3 { background: var(--reach); border-radius: 0 3px 3px 0; }
+  #ioe-root .scale-mark {
+    position: absolute; top: -3px;
+    width: 3px; height: 12px;
+    border-radius: 2px;
+    background: var(--ink);
+  }
+
+  #ioe-root .empty {
+    margin: 20px 24px;
+    padding: 22px;
+    text-align: center;
+    border: 1.5px dashed rgba(14,60,99,0.3);
+    border-radius: 8px;
+    color: #5a6672;
+    font-size: 14px;
+  }
+
+  #ioe-root .footnote {
+    margin: 30px 24px 0;
+    font-size: 11.5px;
+    color: #6b7480;
+    line-height: 1.6;
+    border-top: 1px solid rgba(14,60,99,0.15);
+    padding-top: 14px;
+  }
+  #ioe-root .footnote b { color: var(--blueprint); }
+
+  #ioe-root .ref-section {
+    margin: 44px 24px 0;
+  }
+  #ioe-root .ref-heading {
+    display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    margin-bottom: 4px;
+  }
+  #ioe-root .ref-heading h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--blueprint);
+    margin: 0;
+  }
+  #ioe-root .ref-heading p {
+    font-size: 12.5px;
+    color: #5a6672;
+    margin: 4px 0 16px;
+    max-width: 62ch;
+    line-height: 1.55;
+  }
+  #ioe-root .ref-table-wrap {
+    border: 1px solid rgba(14,60,99,0.18);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  #ioe-root .ref-table-head {
+    background: var(--blueprint);
+    color: var(--paper);
+    padding: 10px 16px;
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 15.5px;
+    font-weight: 600;
+  }
+  #ioe-root table.ref-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+  }
+  #ioe-root table.ref-table th, #ioe-root table.ref-table td {
+    padding: 8px 14px;
+    text-align: left;
+    font-size: 13px;
+    border-top: 1px solid rgba(14,60,99,0.1);
+  }
+  #ioe-root table.ref-table th {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--blueprint);
+    background: #F1EEE3;
+    border-top: none;
+  }
+  #ioe-root table.ref-table td.num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    color: var(--ink);
+  }
+  #ioe-root table.ref-table td.dash { color: var(--muted); }
+  #ioe-root table.ref-table tr.seat-ff td.prog { color: #5a6672; }
+  #ioe-root table.ref-table tbody tr:hover { background: #FBFAF6; }
+
+  @media (max-width: 560px) {
+    #ioe-root .hero h1 { font-size: 22px; }
+    #ioe-root .panel { margin: -14px 14px 0; padding: 14px; }
+    #ioe-root .legend, #ioe-root .partitions, #ioe-root .empty, #ioe-root .footnote, #ioe-root .ref-section { margin-left: 14px; margin-right: 14px; }
+    #ioe-root table.ref-table th, #ioe-root table.ref-table td { padding: 7px 8px; font-size: 12px; }
+  }
+</style>
+
+<script>
+(function(){
+  // ---------------------------------------------------------------
+  // Data: 2082 BS (2025/26) open/general-category admission-list
+  // closing ranks, compiled from campus-published notices via PEA.
+  // l1/l2/l3 = closing rank after 1st / 2nd / 3rd admission list.
+  // null = seat category filled before that list, i.e. no further
+  // admissions happened after the previous list.
+  // ---------------------------------------------------------------
+  var DATA = [
+    // campus, program, seat, l1, l2, l3
+    ["Pulchowk Campus","Civil Engineering","Regular",318,331,341],
+    ["Pulchowk Campus","Civil Engineering","Full Fee",787,981,985],
+    ["Pulchowk Campus","Architecture","Regular",1270,1285,null],
+    ["Pulchowk Campus","Architecture","Full Fee",2114,2413,2498],
+    ["Pulchowk Campus","Electrical Engineering","Regular",370,391,393],
+    ["Pulchowk Campus","Electrical Engineering","Full Fee",1009,1230,1319],
+    ["Pulchowk Campus","Electronics, Communication & Information","Regular",84,87,null],
+    ["Pulchowk Campus","Electronics, Communication & Information","Full Fee",330,356,376],
+    ["Pulchowk Campus","Mechanical Engineering","Regular",334,373,387],
+    ["Pulchowk Campus","Mechanical Engineering","Full Fee",943,1181,1263],
+    ["Pulchowk Campus","Computer Engineering","Regular",27,null,null],
+    ["Pulchowk Campus","Computer Engineering","Full Fee",179,193,null],
+    ["Pulchowk Campus","Aerospace Engineering","Regular",386,null,null],
+    ["Pulchowk Campus","Aerospace Engineering","Full Fee",1670,1868,1933],
+    ["Pulchowk Campus","Chemical Engineering","Regular",841,881,null],
+    ["Pulchowk Campus","Chemical Engineering","Full Fee",2637,3635,4112],
+
+    ["Thapathali Campus","Civil Engineering","Regular",387,522,572],
+    ["Thapathali Campus","Civil Engineering","Full Fee",1200,1564,1897],
+    ["Thapathali Campus","Architecture","Regular",1018,1578,1796],
+    ["Thapathali Campus","Architecture","Full Fee",2581,3433,3826],
+    ["Thapathali Campus","Electronics, Communication & Information","Regular",224,321,356],
+    ["Thapathali Campus","Electronics, Communication & Information","Full Fee",718,838,901],
+    ["Thapathali Campus","Mechanical Engineering","Regular",463,590,614],
+    ["Thapathali Campus","Mechanical Engineering","Full Fee",1860,2198,2424],
+    ["Thapathali Campus","Computer Engineering","Regular",75,105,112],
+    ["Thapathali Campus","Computer Engineering","Full Fee",273,362,419],
+    ["Thapathali Campus","Industrial Engineering","Regular",1665,1877,null],
+    ["Thapathali Campus","Industrial Engineering","Full Fee",4724,6348,6558],
+    ["Thapathali Campus","Automobile Engineering","Regular",1096,1737,1784],
+    ["Thapathali Campus","Automobile Engineering","Full Fee",4706,5943,6616],
+
+    ["Pashchimanchal Campus (WRC, Pokhara)","Civil Engineering","Regular",693,842,972],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Civil Engineering","Full Fee",2448,3411,5127],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Electrical Engineering","Regular",697,790,793],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Electrical Engineering","Full Fee",2988,3555,4129],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Electronics, Communication & Information","Regular",408,492,561],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Electronics, Communication & Information","Full Fee",1703,2073,2340],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Mechanical Engineering","Regular",916,1096,1187],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Mechanical Engineering","Full Fee",3378,4296,4561],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Computer Engineering","Regular",164,257,282],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Computer Engineering","Full Fee",647,942,1053],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Geomatics Engineering","Regular",1291,1487,1551],
+    ["Pashchimanchal Campus (WRC, Pokhara)","Geomatics Engineering","Full Fee",4020,5323,6278],
+
+    ["Purwanchal Campus (ERC, Dharan)","Civil Engineering","Regular",1017,1350,1662],
+    ["Purwanchal Campus (ERC, Dharan)","Civil Engineering","Full Fee",3821,5857,6560],
+    ["Purwanchal Campus (ERC, Dharan)","Electrical Engineering","Regular",1258,1492,1583],
+    ["Purwanchal Campus (ERC, Dharan)","Electrical Engineering","Full Fee",4595,6378,6447],
+    ["Purwanchal Campus (ERC, Dharan)","Electronics, Communication & Information","Regular",942,1768,2684],
+    ["Purwanchal Campus (ERC, Dharan)","Electronics, Communication & Information","Full Fee",3184,4791,6417],
+    ["Purwanchal Campus (ERC, Dharan)","Mechanical Engineering","Regular",1592,1721,1887],
+    ["Purwanchal Campus (ERC, Dharan)","Mechanical Engineering","Full Fee",4953,6616,null],
+    ["Purwanchal Campus (ERC, Dharan)","Computer Engineering","Regular",384,529,618],
+    ["Purwanchal Campus (ERC, Dharan)","Computer Engineering","Full Fee",1598,2046,2644],
+    ["Purwanchal Campus (ERC, Dharan)","Architecture","Regular",3321,4037,4951],
+    ["Purwanchal Campus (ERC, Dharan)","Architecture","Full Fee",6563,null,null],
+    ["Purwanchal Campus (ERC, Dharan)","Agriculture","Regular",3003,3194,3237],
+    ["Purwanchal Campus (ERC, Dharan)","Agriculture","Full Fee",6546,null,null],
+
+    ["Chitwan Engineering Campus","Architecture","Regular",2339,3826,3877],
+    ["Chitwan Engineering Campus","Architecture","Full Fee",6398,null,null],
+  ];
+
+  var CAMPUSES = [
+    "Pulchowk Campus","Thapathali Campus",
+    "Pashchimanchal Campus (WRC, Pokhara)","Purwanchal Campus (ERC, Dharan)",
+    "Chitwan Engineering Campus"
+  ];
+
+  // Rough illustrative marks -> rank curve (140 full marks, ~55 pass mark).
+  // Anchors built from publicly discussed rank bands, NOT an official table.
+  var MARKS_ANCHORS = [
+    [140,1],[130,10],[120,40],[110,100],[105,150],[100,220],
+    [95,340],[90,520],[85,780],[80,1150],[75,1650],[70,2300],
+    [65,3300],[60,4700],[55,6800]
+  ];
+
+  function marksToRankRange(marks){
+    var a = MARKS_ANCHORS;
+    if (marks >= a[0][0]) return {lo:1, hi:a[0][1]+5};
+    if (marks <= a[a.length-1][0]) return {lo:a[a.length-1][1], hi:Math.round(a[a.length-1][1]*1.6)};
+    for (var i=0;i<a.length-1;i++){
+      var hiM=a[i][0], loM=a[i+1][0], hiR=a[i][1], loR=a[i+1][1];
+      if (marks<=hiM && marks>=loM){
+        var t=(hiM-marks)/(hiM-loM);
+        var mid=Math.round(hiR + t*(loR-hiR));
+        return {lo:Math.round(mid*0.75), hi:Math.round(mid*1.3)};
+      }
+    }
+    return {lo:1,hi:9999};
+  }
+
+  var root = document.getElementById('ioe-root');
+  var programSet = {};
+  DATA.forEach(function(r){ programSet[r[1]] = true; });
+  var programList = Object.keys(programSet).sort();
+
+  root.innerHTML = ''
+    + '<div class="hero">'
+    + '  <p class="hero-eyebrow">IOE &middot; Tribhuvan University &middot; Admission Estimator</p>'
+    + '  <h1>Where does your rank or marks actually place you?</h1>'
+    + '  <p>Enter your All Nepal Rank (or your marks, for a rough estimate), pick a course and campuses, and see a clear breakdown of which admission list you\'d likely clear on &mdash; not just "close" or "far".</p>'
+    + '</div>'
+    + '<div class="wrap">'
+    + '  <div class="panel">'
+    + '    <div class="panel-corner"></div>'
+    + '    <div class="mode-toggle">'
+    + '      <button type="button" id="ioe-mode-rank" class="active">I know my rank</button>'
+    + '      <button type="button" id="ioe-mode-marks">I only have my marks</button>'
+    + '    </div>'
+    + '    <div class="row" id="ioe-input-row">'
+    + '      <div class="field" id="ioe-rank-field">'
+    + '        <label for="ioe-rank">Your All Nepal Rank</label>'
+    + '        <input type="number" id="ioe-rank" min="1" placeholder="e.g. 620" />'
+    + '      </div>'
+    + '      <div class="field" id="ioe-marks-field" style="display:none;">'
+    + '        <label for="ioe-marks">Your marks (out of 140)</label>'
+    + '        <input type="number" id="ioe-marks" min="0" max="140" placeholder="e.g. 92" />'
+    + '      </div>'
+    + '      <div class="field">'
+    + '        <label for="ioe-seat">Seat type</label>'
+    + '        <select id="ioe-seat">'
+    + '          <option value="both">Regular + Full Fee</option>'
+    + '          <option value="Regular">Regular (scholarship-eligible)</option>'
+    + '          <option value="Full Fee">Full Fee</option>'
+    + '        </select>'
+    + '      </div>'
+    + '      <div class="field wide">'
+    + '        <label for="ioe-course">Course / program</label>'
+    + '        <input type="text" id="ioe-course" list="ioe-course-list" placeholder="e.g. Computer, Civil, Architecture..." />'
+    + '        <datalist id="ioe-course-list"></datalist>'
+    + '      </div>'
+    + '      <div class="field" style="flex:0 0 auto;">'
+    + '        <button class="btn" id="ioe-go">Check my options</button>'
+    + '      </div>'
+    + '    </div>'
+    + '    <div class="marks-estimate" id="ioe-marks-out"></div>'
+    + '    <p class="hint" id="ioe-hint">Rank is what admission actually runs on. If you already know it (from entrance.ioe.edu.np), use it &mdash; it\'s far more reliable than a marks-based guess, since the same score lands at a different rank every year depending on the applicant pool.</p>'
+    + '    <div class="campus-select" id="ioe-campus-select"></div>'
+    + '  </div>'
+    + '  <div class="legend">'
+    + '    <span><i style="background:var(--safe)"></i>Clears in 1st list</span>'
+    + '    <span><i style="background:var(--moderate)"></i>Clears by 2nd/3rd list</span>'
+    + '    <span><i style="background:var(--reach)"></i>Reach &mdash; needs a later phase</span>'
+    + '  </div>'
+    + '  <div id="ioe-output"></div>'
+    + '  <div class="footnote">'
+    + '    <b>About this data.</b> Figures are open/general-category 1st&ndash;3rd admission-list closing ranks from the 2082 BS (2025/26) IOE cycle, compiled from campus-published notices (Pulchowk, Thapathali, Pashchimanchal/WRC, Purwanchal/ERC, Chitwan). They exclude reserved quotas (female, Janajati, Dalit, disadvantaged, disabled, remote-area), which typically admit at meaningfully higher, i.e. less competitive, ranks. Programs that filled up before the 2nd or 3rd list show only the lists that actually happened. Admission can continue up to a 12th list in later phases, so a "reach" tag means later-phase potential, not "no chance." The marks-to-rank estimate is an illustrative approximation built from publicly discussed rank bands, not an official table &mdash; treat it as a rough starting point only. Always confirm current cutoffs and counselling dates at <b>entrance.ioe.edu.np</b> before finalising your priority list.'
+    + '  </div>'
+    + '  <div class="ref-section">'
+    + '    <div class="ref-heading"><h2>Full cutoff reference &mdash; every list, every college</h2></div>'
+    + '    <p>Every published open/general-category closing rank for the 2082 BS cycle, list by list, with no filtering by your rank. Use this to look up a college directly rather than through the estimator above.</p>'
+    + '    <div id="ioe-ref-tables"></div>'
+    + '  </div>'
+    + '</div>';
+
+  var modeRankBtn = root.querySelector('#ioe-mode-rank');
+  var modeMarksBtn = root.querySelector('#ioe-mode-marks');
+  var rankField = root.querySelector('#ioe-rank-field');
+  var marksField = root.querySelector('#ioe-marks-field');
+  var rankInput = root.querySelector('#ioe-rank');
+  var marksInput = root.querySelector('#ioe-marks');
+  var marksOut = root.querySelector('#ioe-marks-out');
+  var hint = root.querySelector('#ioe-hint');
+  var seatSelect = root.querySelector('#ioe-seat');
+  var courseInput = root.querySelector('#ioe-course');
+  var courseList = root.querySelector('#ioe-course-list');
+  var campusSelectWrap = root.querySelector('#ioe-campus-select');
+  var output = root.querySelector('#ioe-output');
+  var goBtn = root.querySelector('#ioe-go');
+
+  programList.forEach(function(p){
+    var opt = document.createElement('option');
+    opt.value = p;
+    courseList.appendChild(opt);
+  });
+
+  var activeCampuses = {};
+  CAMPUSES.forEach(function(c){ activeCampuses[c] = true; });
+  CAMPUSES.forEach(function(c){
+    var chip = document.createElement('div');
+    chip.className = 'chip on';
+    chip.textContent = c.replace(/ Campus.*/,'').replace('Pashchimanchal','Pashchimanchal (WRC)').replace('Purwanchal','Purwanchal (ERC)');
+    chip.dataset.campus = c;
+    chip.addEventListener('click', function(){
+      activeCampuses[c] = !activeCampuses[c];
+      chip.classList.toggle('on', activeCampuses[c]);
+      render();
+    });
+    campusSelectWrap.appendChild(chip);
+  });
+
+  var mode = 'rank';
+  function setMode(m){
+    mode = m;
+    modeRankBtn.classList.toggle('active', m==='rank');
+    modeMarksBtn.classList.toggle('active', m==='marks');
+    rankField.style.display = m==='rank' ? '' : 'none';
+    marksField.style.display = m==='marks' ? '' : 'none';
+    hint.textContent = m==='rank'
+      ? 'Rank is what admission actually runs on. If you already know it (from entrance.ioe.edu.np), it\'s far more reliable than a marks-based guess.'
+      : 'This converts marks to an approximate rank band using publicly discussed patterns, not an official formula \u2014 the same marks can land at very different ranks in different years. Switch to rank mode the moment you have your actual rank.';
+    marksOut.style.display = 'none';
+    render();
+  }
+  modeRankBtn.addEventListener('click', function(){ setMode('rank'); });
+  modeMarksBtn.addEventListener('click', function(){ setMode('marks'); });
+
+  function currentRank(){
+    if (mode === 'rank'){
+      var r = parseInt(rankInput.value, 10);
+      return (r && r > 0) ? r : null;
+    } else {
+      var m = parseFloat(marksInput.value);
+      if (!m && m !== 0) return null;
+      var band = marksToRankRange(m);
+      marksOut.style.display = 'block';
+      marksOut.textContent = 'Estimated rank band: roughly ' + band.lo + '\u2013' + band.hi + ' (very approximate \u2014 used below as the midpoint).';
+      return Math.round((band.lo+band.hi)/2);
+    }
+  }
+
+  function tierFor(rank, l1, l2, l3){
+    var vals = [l1,l2,l3].filter(function(v){ return v!=null; });
+    var sorted = vals.slice().sort(function(a,b){return a-b;});
+    if (rank <= sorted[0]) return {cls:'safe', text:'Clears \u2014 1st list (rank ' + sorted[0] + ')'};
+    if (sorted.length>1 && rank <= sorted[1]) return {cls:'moderate', text:'Clears \u2014 2nd list (rank ' + sorted[1] + ')'};
+    if (sorted.length>2 && rank <= sorted[2]) return {cls:'moderate', text:'Clears \u2014 3rd list (rank ' + sorted[2] + ')'};
+    var top = sorted[sorted.length-1];
+    if (rank <= top*1.3) return {cls:'reach', text:'Beyond 3rd list \u2014 possible in a later phase'};
+    return {cls:'out', text:'Out of recent range'};
+  }
+
+  function render(){
+    var rank = currentRank();
+    var seat = seatSelect.value;
+    var course = courseInput.value.trim().toLowerCase();
+
+    if (!rank){
+      output.innerHTML = '<div class="empty">Enter your rank ' + (mode==='marks'?'or marks ':'') + 'above to see a shortlist.</div>';
+      return;
+    }
+
+    output.innerHTML = '';
+    var anyAtAll = false;
+
+    CAMPUSES.forEach(function(campus){
+      if (!activeCampuses[campus]) return;
+      var rows = DATA.filter(function(r){
+        if (r[0] !== campus) return false;
+        if (seat !== 'both' && r[2] !== seat) return false;
+        if (course && r[1].toLowerCase().indexOf(course) === -1) return false;
+        return true;
+      }).map(function(r){
+        var t = tierFor(rank, r[3], r[4], r[5]);
+        return {program:r[1], seat:r[2], l1:r[3], l2:r[4], l3:r[5], tier:t};
+      });
+
+      // only show programs that are at least "reach" or better (hide totally out-of-range to keep list clean),
+      // unless a course search is active, then show everything matching so the user sees why it's out of range too.
+      var visible = rows.filter(function(row){ return course || row.tier.cls !== 'out'; });
+      if (!visible.length) return;
+
+      visible.sort(function(a,b){
+        var order = {safe:0, moderate:1, reach:2, out:3};
+        if (order[a.tier.cls] !== order[b.tier.cls]) return order[a.tier.cls]-order[b.tier.cls];
+        return (a.l3||a.l2||a.l1) - (b.l3||b.l2||b.l1);
+      });
+
+      anyAtAll = true;
+      var part = document.createElement('div');
+      part.className = 'partition';
+      var head = document.createElement('div');
+      head.className = 'partition-head';
+      head.innerHTML = '<h3>' + campus + '</h3><span class="count">' + visible.length + ' program' + (visible.length===1?'':'s') + '</span>';
+      part.appendChild(head);
+
+      visible.forEach(function(row){
+        var vals = [row.l1,row.l2,row.l3].filter(function(v){return v!=null;});
+        var maxV = vals[vals.length-1];
+        var segs = [];
+        var prev = 0;
+        [['l1',row.l1],['l2',row.l2],['l3',row.l3]].forEach(function(pair){
+          if (pair[1]==null) return;
+          var width = ((pair[1]-prev)/maxV)*100;
+          segs.push('<i class="'+pair[0]+'" style="width:'+Math.max(width,2)+'%"></i>');
+          prev = pair[1];
+        });
+        var markPos = Math.min(100, Math.max(0, (rank/ (maxV*1.3)) *100));
+
+        var prow = document.createElement('div');
+        prow.className = 'prow';
+        prow.innerHTML =
+          '<div class="prow-title">' + row.program + '</div>' +
+          '<div class="badge ' + row.tier.cls + '">' + (row.tier.cls==='out' ? 'Out of range' : row.tier.cls==='reach' ? 'Reach' : row.tier.cls==='safe' ? '1st list' : 'Later list') + '</div>' +
+          '<div class="prow-sub">' + row.seat + ' seat &middot; ' + row.tier.text + '</div>' +
+          '<div class="scale">' + segs.join('') + '<div class="scale-mark" style="left:' + markPos + '%"></div></div>';
+        part.appendChild(prow);
+      });
+
+      output.appendChild(part);
+    });
+
+    if (!anyAtAll){
+      var empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.innerHTML = 'No matching programs in the selected campuses' + (course ? ' for "' + courseInput.value + '"' : '') + ' at rank ' + rank + '.<br>Try widening your campus selection, clearing the course filter, or checking reserved-quota cutoffs (female, Janajati, Dalit, disadvantaged, remote-district), which run higher than the general-seat figures here.';
+      output.appendChild(empty);
+    }
+  }
+
+  goBtn.addEventListener('click', render);
+  rankInput.addEventListener('keydown', function(e){ if (e.key === 'Enter') render(); });
+  marksInput.addEventListener('keydown', function(e){ if (e.key === 'Enter') render(); });
+  courseInput.addEventListener('input', function(){ render(); });
+  seatSelect.addEventListener('change', render);
+
+  render();
+
+  // ---------------------------------------------------------------
+  // Full reference tables: every published list, every college,
+  // unfiltered by rank/marks.
+  // ---------------------------------------------------------------
+  function fmt(v){ return v==null ? '<span class="dash">&mdash;</span>' : '#' + v; }
+
+  var refWrap = root.querySelector('#ioe-ref-tables');
+  CAMPUSES.forEach(function(campus){
+    var rows = DATA.filter(function(r){ return r[0] === campus; });
+    if (!rows.length) return;
+
+    var tableWrap = document.createElement('div');
+    tableWrap.className = 'ref-table-wrap';
+
+    var head = document.createElement('div');
+    head.className = 'ref-table-head';
+    head.textContent = campus;
+    tableWrap.appendChild(head);
+
+    var table = document.createElement('table');
+    table.className = 'ref-table';
+    table.innerHTML =
+      '<thead><tr>' +
+      '<th>Program</th><th>Seat</th><th>1st list</th><th>2nd list</th><th>3rd list</th>' +
+      '</tr></thead>';
+    var tbody = document.createElement('tbody');
+
+    // group by program so Regular/Full Fee rows sit together
+    var progOrder = [];
+    var byProg = {};
+    rows.forEach(function(r){
+      if (!byProg[r[1]]) { byProg[r[1]] = []; progOrder.push(r[1]); }
+      byProg[r[1]].push(r);
+    });
+
+    progOrder.forEach(function(prog){
+      byProg[prog].forEach(function(r, idx){
+        var tr = document.createElement('tr');
+        if (r[2] === 'Full Fee') tr.className = 'seat-ff';
+        tr.innerHTML =
+          '<td class="prog">' + (idx === 0 ? prog : '') + '</td>' +
+          '<td>' + r[2] + '</td>' +
+          '<td class="num">' + fmt(r[3]) + '</td>' +
+          '<td class="num">' + fmt(r[4]) + '</td>' +
+          '<td class="num">' + fmt(r[5]) + '</td>';
+        tbody.appendChild(tr);
+      });
+    });
+
+    table.appendChild(tbody);
+    tableWrap.appendChild(table);
+    refWrap.appendChild(tableWrap);
+  });
+})();
+</script>
